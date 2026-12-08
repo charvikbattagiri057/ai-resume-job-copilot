@@ -25,7 +25,7 @@ SEARCH_SOURCES_PATH = DATA_DIR / "search_sources.json"
 TRACKER_DB_PATH = DATA_DIR / "tracker.db"
 TYPST_TEMPLATE_PATH = TEMPLATES_DIR / "resume_template.typ"
 
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 load_dotenv(BASE_DIR / ".env")
 

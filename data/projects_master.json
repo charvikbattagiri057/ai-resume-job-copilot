@@ -1,210 +1,283 @@
 [
   {
+    "id": "ai-resume-job-copilot",
+    "title": "Local-First AI Resume Tailoring & Job Application Copilot",
+    "domain_tags": [
+      "software",
+      "aiml"
+    ],
+    "tech_stack": [
+      "Python",
+      "Gemini 2.5 Flash",
+      "Typst",
+      "Playwright",
+      "SQLite",
+      "Pydantic"
+    ],
+    "bullets": [
+      "Architected a modular Python CLI agent utilizing Gemini 2.5 Flash and Pydantic to dynamically tailor ATS-parseable Typst resume PDFs.",
+      "Engineered automated multi-portal internship discovery in Python, filtering opportunities by skill fit and stipend into a local SQLite tracker.",
+      "Implemented a persistent Playwright browser automation pipeline featuring a strict Human-in-the-Loop review gate for secure application submission."
+    ],
+    "source": "github",
+    "url": "https://github.com/charvikbattagiri057/ai-resume-job-copilot",
+    "updated_at": "2026-12-08T15:36:12Z"
+  },
+  {
     "id": "medicare-plus-care",
-    "title": "medicare plus care",
+    "title": "Medicare Plus Care Healthcare Web Platform",
     "domain_tags": [
       "software"
     ],
     "tech_stack": [
-      "TypeScript"
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS"
     ],
     "bullets": [
-      "Developed medicare plus care using TypeScript.",
-      "Implemented core system architecture utilizing TypeScript.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Developed a robust TypeScript web application platform delivering responsive user interfaces for patient healthcare workflows.",
+      "Optimized frontend component modularity and asynchronous data fetching to ensure low-latency rendering and seamless user navigation.",
+      "Integrated modern UI design patterns and strict type checking to enhance maintainability and prevent runtime interface errors."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/medicare-plus-care"
+    "url": "https://github.com/charvikbattagiri057/medicare-plus-care",
+    "updated_at": "2026-11-17T12:36:53Z"
   },
   {
     "id": "klh-ece-2025-2026-2-power-circuit-ai",
-    "title": "KLH ECE 2025 2026 2 Power Circuit AI",
+    "title": "Power Circuit AI-Lite: LLM-Driven Netlist Generation Pipeline",
     "domain_tags": [
-      "aiml"
+      "aiml",
+      "embedded",
+      "vlsi"
     ],
     "tech_stack": [
-      "Python"
+      "Python",
+      "FastAPI",
+      "Google Gemini",
+      "SKiDL",
+      "KiCad"
     ],
     "bullets": [
-      "Developed KLH ECE 2025 2026 2 Power Circuit AI using Python.",
-      "Implemented core system architecture utilizing Python.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Built a FastAPI backend integrating Google Gemini to parse natural language specifications into structured DC-DC power converter parameters.",
+      "Programmed automated SKiDL code generators to compute component values through analytical design equations without model arithmetic error.",
+      "Executed programmatic Electrical Rules Checks to validate netlist connectivity before exporting KiCad-compatible schematic files."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/KLH-ECE-2025-2026-2-Power-Circuit-AI"
+    "url": "https://github.com/charvikbattagiri057/KLH-ECE-2025-2026-2-Power-Circuit-AI",
+    "updated_at": "2026-11-16T12:15:07Z"
   },
   {
     "id": "gridguard-solar-pv-battery-storage-telemetry-dashboard",
     "title": "GridGuard Solar PV Battery Storage Telemetry Dashboard",
     "domain_tags": [
+      "embedded",
       "software"
     ],
     "tech_stack": [
-      "Python"
+      "Python",
+      "IoT",
+      "Dashboard"
     ],
     "bullets": [
-      "Developed GridGuard Solar PV Battery Storage Telemetry Dashboard using Python.",
-      "Implemented core system architecture utilizing Python.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Designed a solar PV and battery storage telemetry dashboard for real-time monitoring of renewable energy generation metrics.",
+      "Processed multi-sensor time-series data streams in Python to evaluate photovoltaic system efficiency and battery state-of-charge.",
+      "Visualized power load profiles and storage metrics through interactive telemetry widgets for rapid anomaly detection."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/GridGuard-Solar-PV-Battery-Storage-Telemetry-Dashboard"
+    "url": "https://github.com/charvikbattagiri057/GridGuard-Solar-PV-Battery-Storage-Telemetry-Dashboard",
+    "updated_at": "2026-10-17T07:08:40Z"
   },
   {
     "id": "a-comparative-study-of-zero-crossing-detection-methods-for-phase-shift-pwm-control",
-    "title": "A Comparative Study of Zero Crossing Detection Methods for Phase Shift PWM Control",
+    "title": "Resonant Plasma Inverter Control & DSP Simulation Pipeline",
     "domain_tags": [
-      "software"
+      "embedded",
+      "vlsi"
     ],
     "tech_stack": [
-      "Jupyter Notebook"
+      "Python",
+      "Jupyter Notebook",
+      "SciPy",
+      "NumPy",
+      "DSP"
     ],
     "bullets": [
-      "Developed A Comparative Study of Zero Crossing Detection Methods for Phase Shift PWM Control using Jupyter Notebook.",
-      "Implemented core system architecture utilizing Jupyter Notebook.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Simulated a high-frequency DSP control pipeline in Python featuring sub-sample interpolated zero-crossing detection and harmonic filtering.",
+      "Modeled MOSFET drain-source voltage discharge dynamics to quantify zero-voltage switching power loss reductions under noise.",
+      "Generated multi-panel analytical diagnostic plots verifying phase-shift PWM pulse synchronization for resonant plasma power supplies."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/A-Comparative-Study-of-Zero-Crossing-Detection-Methods-for-Phase-Shift-PWM-Control"
+    "url": "https://github.com/charvikbattagiri057/A-Comparative-Study-of-Zero-Crossing-Detection-Methods-for-Phase-Shift-PWM-Control",
+    "updated_at": "2026-10-16T06:45:45Z"
   },
   {
     "id": "multi-objective-ppo-based-receiver-energy--and-sic-complexity-aware-noma-scheduling",
-    "title": "MULTI OBJECTIVE PPO BASED RECEIVER ENERGY  AND SIC COMPLEXITY AWARE NOMA SCHEDULING",
+    "title": "Multi-Objective PPO-Based NOMA Resource Scheduler",
     "domain_tags": [
-      "software"
+      "aiml",
+      "networking"
     ],
     "tech_stack": [
-      "Python"
+      "Python",
+      "Gymnasium",
+      "Stable-Baselines3",
+      "PyTorch"
     ],
     "bullets": [
-      "Developed MULTI OBJECTIVE PPO BASED RECEIVER ENERGY  AND SIC COMPLEXITY AWARE NOMA SCHEDULING using Python.",
-      "Implemented core system architecture utilizing Python.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Formulated a multi-objective Markov Decision Process in Gymnasium to optimize 5G NOMA downlink power allocation and user clustering.",
+      "Trained a Proximal Policy Optimization agent using Stable-Baselines3 to balance Shannon throughput against hardware-aware SIC complexity.",
+      "Evaluated reinforcement learning scheduling policies against baseline schedulers under imperfect channel state information conditions."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/MULTI-OBJECTIVE-PPO-BASED-RECEIVER-ENERGY--AND-SIC-COMPLEXITY-AWARE-NOMA-SCHEDULING"
+    "url": "https://github.com/charvikbattagiri057/MULTI-OBJECTIVE-PPO-BASED-RECEIVER-ENERGY--AND-SIC-COMPLEXITY-AWARE-NOMA-SCHEDULING",
+    "updated_at": "2026-10-15T03:46:07Z"
   },
   {
     "id": "credit-cibil-score-tracker",
-    "title": "Credit Cibil Score Tracker",
+    "title": "Credit CIBIL Score Tracker Web Application",
     "domain_tags": [
       "software"
     ],
     "tech_stack": [
-      "JavaScript"
+      "React.js",
+      "React Router",
+      "Context API",
+      "JavaScript",
+      "Vite"
     ],
     "bullets": [
-      "Developed Credit Cibil Score Tracker using JavaScript.",
-      "Implemented core system architecture utilizing JavaScript.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Engineered a ten-module financial dashboard using React Hooks and Context API for client-side state management without external frameworks.",
+      "Implemented protected multi-page routing with React Router DOM for user authentication, dispute filing, and admin panel access.",
+      "Developed interactive SVG score trend charts and report export features allowing users to download history records as CSV."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/Credit-Cibil-Score-Tracker"
+    "url": "https://github.com/charvikbattagiri057/Credit-Cibil-Score-Tracker",
+    "updated_at": "2026-06-20T04:46:09Z"
   },
   {
     "id": "dsa-2-case-studies-co1-co2-co3",
-    "title": "DSA 2 Case Studies CO1 CO2 CO3",
+    "title": "Advanced Data Structures & Algorithms Case Studies",
     "domain_tags": [
       "software"
     ],
     "tech_stack": [
-      "Python"
+      "Python",
+      "Algorithms",
+      "Data Structures"
     ],
     "bullets": [
-      "Developed DSA 2 Case Studies CO1 CO2 CO3 using Python.",
-      "Implemented core system architecture utilizing Python.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Implemented complex data structures and algorithmic case studies in Python to solve optimized pathfinding and sorting problems.",
+      "Evaluated time and space complexity trade-offs across multiple algorithmic implementations to ensure optimal execution scaling.",
+      "Validated solution correctness through rigorous test suites covering edge cases and performance benchmarks."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/DSA-2-Case-Studies-CO1-CO2-CO3"
+    "url": "https://github.com/charvikbattagiri057/DSA-2-Case-Studies-CO1-CO2-CO3",
+    "updated_at": "2026-06-09T04:01:59Z"
   },
   {
     "id": "automated-interview-slot-scheduler",
-    "title": "Automated Interview Slot Scheduler",
+    "title": "Automated Interview Slot Scheduler (AISS)",
     "domain_tags": [
-      "software"
+      "software",
+      "aiml"
     ],
     "tech_stack": [
-      "HTML"
+      "Python",
+      "HTML",
+      "CSP Solver",
+      "BFS Search"
     ],
     "bullets": [
-      "Developed Automated Interview Slot Scheduler using HTML.",
-      "Implemented core system architecture utilizing HTML.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Built an intelligent scheduling pipeline in Python combining PEAS agent models, BFS reachability scans, and backtracking CSP solvers.",
+      "Integrated a Minimum Remaining Values heuristic and multi-criteria utility scoring function to optimize interviewer-candidate alignment.",
+      "Exported generated schedules into machine-readable JSON and CSV formats alongside a visual HTML web dashboard."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/-Automated-Interview-Slot-Scheduler"
+    "url": "https://github.com/charvikbattagiri057/-Automated-Interview-Slot-Scheduler",
+    "updated_at": "2026-05-28T06:43:46Z"
   },
   {
     "id": "credit-cibil-score-tracker-fedf",
-    "title": "Credit Cibil Score Tracker FEDF",
+    "title": "Credit CIBIL Score Tracker FEDF Frontend",
     "domain_tags": [
       "software"
     ],
     "tech_stack": [
-      "Python"
+      "React",
+      "JavaScript",
+      "CSS3"
     ],
     "bullets": [
-      "Developed Credit Cibil Score Tracker FEDF using Python.",
-      "Implemented core system architecture utilizing Python.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Designed responsive component layouts for credit score tracking using modular CSS3 styling and component-driven architecture.",
+      "Configured build pipelines with Vite to optimize asset bundling and enable rapid development reloading.",
+      "Integrated client-side form validation and state handling to support seamless user registrations and report views."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/Credit-Cibil-Score-Tracker-FEDF"
+    "url": "https://github.com/charvikbattagiri057/Credit-Cibil-Score-Tracker-FEDF",
+    "updated_at": "2026-05-09T03:31:27Z"
   },
   {
     "id": "fedf-2520040108",
-    "title": "FEDF 2520040108",
+    "title": "FEDF React Vite Frontend Starter",
     "domain_tags": [
       "software"
     ],
     "tech_stack": [
+      "React",
+      "Vite",
+      "ESLint",
       "JavaScript"
     ],
     "bullets": [
-      "Developed FEDF 2520040108 using JavaScript.",
-      "Implemented core system architecture utilizing JavaScript.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Configured a high-performance React application template utilizing Vite for accelerated module hot module replacement.",
+      "Integrated ESLint static analysis rules to enforce code quality and stylistic consistency across project components.",
+      "Established baseline directory structures for scalable component and state management integration."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/FEDF-2520040108"
+    "url": "https://github.com/charvikbattagiri057/FEDF-2520040108",
+    "updated_at": "2026-05-07T03:45:00Z"
   },
   {
     "id": "digital-system-for-scheduling-hospital-appointments",
-    "title": "digital system for scheduling hospital appointments",
+    "title": "Digital Hospital Appointment Scheduling System",
     "domain_tags": [
       "software"
     ],
     "tech_stack": [
-      "HTML"
+      "HTML",
+      "CSS",
+      "JavaScript"
     ],
     "bullets": [
-      "Developed digital system for scheduling hospital appointments using HTML.",
-      "Implemented core system architecture utilizing HTML.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Developed a web-based hospital appointment booking interface using HTML, CSS, and JavaScript for patient management.",
+      "Implemented client-side form handling to validate doctor availability and prevent appointment time conflicts.",
+      "Created an intuitive dashboard layout displaying scheduled consultations and medical staff schedules."
     ],
     "source": "github",
-    "url": "https://github.com/charvikbattagiri057/digital-system-for-scheduling-hospital-appointments"
+    "url": "https://github.com/charvikbattagiri057/digital-system-for-scheduling-hospital-appointments",
+    "updated_at": "2026-03-09T08:49:05Z"
   },
   {
     "id": "powersentry-iot",
     "title": "PowerSentry: Smart Power Monitoring & Overload Protection System",
     "domain_tags": [
-      "embedded"
+      "embedded",
+      "software"
     ],
     "tech_stack": [
       "ESP32",
       "ACS712",
       "ZMPT101B",
       "4-Channel Relay",
-      "I2C OLED/LCD",
       "Blynk IoT",
       "C++"
     ],
     "bullets": [
-      "ESP32-based smart power monitoring and automated overload protection system utilizing ACS712 current sensor, ZMPT101B voltage sensor, 4-channel relay module, I2C OLED/LCD display, and Blynk IoT integration for real-time telemetry and remote load tripping.",
-      "Implemented core system architecture utilizing ESP32, ACS712, ZMPT101B, 4-Channel Relay.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Programmed an ESP32 microcontroller in C++ to sample current and voltage telemetry via ACS712 and ZMPT101B sensors.",
+      "Integrated Blynk IoT cloud platform to stream real-time power metrics and enable remote load tripping through a 4-channel relay.",
+      "Automated over-current protection routines to disconnect faulty loads within milliseconds of threshold violation."
     ],
     "source": "local"
   },
@@ -212,8 +285,8 @@
     "id": "sdn-ddos-mitigation",
     "title": "SDN Multi-Type DDoS Detection & Reversible Mitigation",
     "domain_tags": [
-      "aiml",
-      "networking"
+      "networking",
+      "aiml"
     ],
     "tech_stack": [
       "Python",
@@ -221,13 +294,12 @@
       "Ryu SDN",
       "scikit-learn",
       "SVM",
-      "Random Forest",
       "OpenFlow"
     ],
     "bullets": [
-      "Two-stage multi-type DDoS detection and graduated reversible mitigation framework implemented in a Mininet + Ryu SDN smart campus network, extending a Hybrid SVM-RF machine learning classification architecture.",
-      "Implemented core system architecture utilizing Python, Mininet, Ryu SDN, scikit-learn.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Implemented a hybrid SVM and Random Forest machine learning classification engine in Python to detect multi-type DDoS traffic patterns.",
+      "Configured a Mininet and Ryu SDN smart campus network environment to manage OpenFlow switch flow tables dynamically.",
+      "Executed graduated reversible mitigation rules to throttle malicious packet flows while maintaining legitimate network throughput."
     ],
     "source": "local"
   },
@@ -235,21 +307,20 @@
     "id": "gridguard-web",
     "title": "GridGuard: Real-Time Web Monitoring Platform",
     "domain_tags": [
-      "software"
+      "software",
+      "networking"
     ],
     "tech_stack": [
       "Node.js",
       "Express",
       "Socket.IO",
       "PostgreSQL",
-      "JavaScript",
-      "HTML",
-      "CSS"
+      "JavaScript"
     ],
     "bullets": [
-      "Real-time full-stack web application engineered with Node.js, Express, Socket.IO for low-latency bidirectional telemetry streaming, and PostgreSQL for persistent event and state storage.",
-      "Implemented core system architecture utilizing Node.js, Express, Socket.IO, PostgreSQL.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Engineered a real-time full-stack web application using Node.js, Express, and Socket.IO for low-latency bidirectional telemetry streaming.",
+      "Structured PostgreSQL relational schemas for persistent event logging and historical state management.",
+      "Optimized WebSocket event handlers to broadcast high-frequency sensor updates across connected client dashboards simultaneously."
     ],
     "source": "local"
   },
@@ -258,21 +329,20 @@
     "title": "AI-Based Adaptive AM Receiver with Intelligent Noise Cancellation",
     "domain_tags": [
       "aiml",
-      "networking"
+      "embedded"
     ],
     "tech_stack": [
       "Python",
       "PyTorch",
-      "scikit-learn",
       "NumPy",
       "SciPy",
       "Streamlit",
       "LMS/RLS Filters"
     ],
     "bullets": [
-      "Python-based adaptive software-defined AM receiver built with NumPy, SciPy, scikit-learn, PyTorch, and Streamlit that classifies channel noise profiles and dynamically routes signals to LMS, RLS, or neural network denoisers.",
-      "Implemented core system architecture utilizing Python, PyTorch, scikit-learn, NumPy.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Developed a software-defined AM receiver in Python using NumPy and SciPy to process incoming radio frequency waveforms.",
+      "Trained machine learning classifiers with scikit-learn and PyTorch to categorize channel noise profiles in real time.",
+      "Built an interactive Streamlit web interface that dynamically routes noisy signals to LMS, RLS, or neural network denoisers."
     ],
     "source": "local"
   },
@@ -290,9 +360,9 @@
       "8x8 Multiplier"
     ],
     "bullets": [
-      "Gate-level CMOS schematic design, transient simulation, and power-delay-area trade-off analysis of full adder topologies and 64-partial-product 8x8 multipliers in LTspice.",
-      "Implemented core system architecture utilizing LTspice, CMOS VLSI Design, Digital Logic, Full Adders.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Designed gate-level CMOS schematics for diverse full adder topologies and 64-partial-product 8x8 multipliers in LTspice.",
+      "Executed transient circuit simulations to evaluate propagation delay, static power dissipation, and silicon area trade-offs.",
+      "Analyzed power-delay-product metrics across topologies to identify optimal transistor sizing for high-performance arithmetic blocks."
     ],
     "source": "local"
   },
@@ -300,7 +370,9 @@
     "id": "ai-power-circuit-gen",
     "title": "AI-Powered Power Circuit Generator",
     "domain_tags": [
-      "aiml"
+      "aiml",
+      "vlsi",
+      "embedded"
     ],
     "tech_stack": [
       "Python",
@@ -309,9 +381,9 @@
       "LTspice"
     ],
     "bullets": [
-      "Automated circuit synthesis and verification pipeline combining Python, Gemini API, SKiDL, and LTspice to generate netlists and validate electrical power circuits from natural language prompts.",
-      "Implemented core system architecture utilizing Python, Gemini API, SKiDL, LTspice.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Created an automated hardware design pipeline combining Python, the Gemini API, and SKiDL to synthesize circuit netlists.",
+      "Parsed natural language design prompts into structured electrical specifications for automated schematic generation.",
+      "Integrated LTspice simulation routines to verify electrical characteristics and validate converter topologies prior to layout."
     ],
     "source": "local"
   },
@@ -319,7 +391,8 @@
     "id": "iot-medicine-reminder-am-rx",
     "title": "IoT Smart Medicine Reminder Box & Tunable AM Receiver",
     "domain_tags": [
-      "embedded"
+      "embedded",
+      "vlsi"
     ],
     "tech_stack": [
       "ESP32",
@@ -330,9 +403,9 @@
       "C++"
     ],
     "bullets": [
-      "ESP32 + RTC + SSD1306 OLED smart medicine reminder prototype with scheduled alerts, alongside an analog tunable AM receiver circuit simulated in NI Multisim and validated on a physical breadboard.",
-      "Implemented core system architecture utilizing ESP32, RTC, SSD1306 OLED, NI Multisim.",
-      "Validated functionality through structured testing and end-to-end verification."
+      "Developed an ESP32 smart medicine reminder prototype in C++ utilizing an RTC module and SSD1306 OLED display for scheduled alerts.",
+      "Simulated an analog tunable AM receiver circuit in NI Multisim to evaluate resonant tuning curves and demodulation fidelity.",
+      "Fabricated and validated the physical analog receiver circuit on a breadboard using discrete passive and active components."
     ],
     "source": "local"
   }
