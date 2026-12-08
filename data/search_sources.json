@@ -1,0 +1,40 @@
+{
+  "internshala": {
+    "enabled": true,
+    "base_url": "https://internshala.com/internships/",
+    "role_slugs": {
+      "SWE": "software-development-internship",
+      "AI": "machine-learning-internship,artificial-intelligence-internship",
+      "Embedded": "embedded-systems-internship,internet-of-things-iot-internship",
+      "VLSI": "vlsi-design-internship,electronics-internship"
+    },
+    "location_paths": {
+      "remote": "work-from-home-",
+      "hyderabad": "internship-in-hyderabad/"
+    },
+    "min_stipend_param": "stipend"
+  },
+  "wellfound": {
+    "enabled": true,
+    "search_urls": [
+      "https://wellfound.com/role/r/software-engineer?remote=true&jobType=internship",
+      "https://wellfound.com/role/r/machine-learning-engineer?remote=true&jobType=internship"
+    ]
+  },
+  "unstop": {
+    "enabled": true,
+    "api_url": "https://unstop.com/api/public/opportunity/search-result?opportunity=internships&per_page=20&searchTerm={query}"
+  },
+  "direct_ats": {
+    "greenhouse": [
+      "razorpay",
+      "postman",
+      "browserstack"
+    ],
+    "lever": [
+      "CRED",
+      "meesho"
+    ],
+    "ashby": []
+  }
+}

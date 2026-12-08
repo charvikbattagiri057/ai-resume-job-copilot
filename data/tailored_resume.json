@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "company": "Razorpay",
+    "role": "AI Software Engineering Intern",
+    "fit_score": 92,
+    "fit_reasoning": "Matched 8 profile skills against JD keywords (offline dry-run).",
+    "jd_keywords": [
+      "Python",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Socket.IO",
+      "PyTorch",
+      "scikit-learn",
+      "Gemini API"
+    ],
+    "generated_at": "2026-12-08T21:05:09"
+  },
+  "header": {
+    "name": "Battagiri Ranga Charvik",
+    "location": "Hyderabad, Telangana, India",
+    "email": "charvik.battagiri@gmail.com",
+    "phone": "+91 6304516398",
+    "github": "https://github.com/charvikbattagiri057"
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Electronics and Communication Engineering (ECE)",
+      "institution": "KLH University (KL University, Hyderabad)",
+      "roll_no": "2520040108",
+      "status": "Pursuing",
+      "period": "2025–2029"
+    },
+    {
+      "degree": "Intermediate (MPC)",
+      "institution": "Sri Chaitanya Junior Kalasala",
+      "status": "Completed",
+      "period": "2023–2025"
+    },
+    {
+      "degree": "1st–10th Class",
+      "institution": "Bhashyam Public School",
+      "status": "Completed",
+      "period": "2013–2023"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Software & AI/ML",
+      "items": [
+        "Python",
+        "Java",
+        "C++",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "React",
+        "PostgreSQL",
+        "Socket.IO",
+        "PyTorch",
+        "scikit-learn",
+        "NumPy",
+        "SciPy",
+        "Streamlit",
+        "Gemini API",
+        "Git/GitHub",
+        "Postman",
+        "Linux/WSL"
+      ]
+    },
+    {
+      "category": "Hardware, Embedded & VLSI",
+      "items": [
+        "ESP32",
+        "ESP32-CAM",
+        "ESP32-C3",
+        "Arduino",
+        "EasyEDA Pro (PCB Design)",
+        "NI Multisim",
+        "LTspice",
+        "CMOS VLSI Design",
+        "Signal Processing",
+        "SDN (Mininet + Ryu)"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "gridguard-web",
+      "title": "GridGuard: Real-Time Web Monitoring Platform",
+      "tech_stack": [
+        "Node.js",
+        "Express",
+        "Socket.IO",
+        "PostgreSQL",
+        "JavaScript",
+        "HTML"
+      ],
+      "bullets": [
+        "Real-time full-stack web application engineered with Node.js, Express, Socket.IO for low-latency bidirectional telemetry streaming, and PostgreSQL for persistent event and state storage.",
+        "Implemented core system architecture utilizing Node.js, Express, Socket.IO, PostgreSQL.",
+        "Validated functionality through structured testing and end-to-end verification."
+      ]
+    },
+    {
+      "id": "a-comparative-study-of-zero-crossing-detection-methods-for-phase-shift-pwm-control",
+      "title": "A Comparative Study of Zero Crossing Detection Methods for Phase Shift PWM Control",
+      "tech_stack": [
+        "Jupyter Notebook"
+      ],
+      "bullets": [
+        "Developed A Comparative Study of Zero Crossing Detection Methods for Phase Shift PWM Control using Jupyter Notebook.",
+        "Implemented core system architecture utilizing Jupyter Notebook.",
+        "Validated functionality through structured testing and end-to-end verification."
+      ]
+    },
+    {
+      "id": "multi-objective-ppo-based-receiver-energy--and-sic-complexity-aware-noma-scheduling",
+      "title": "MULTI OBJECTIVE PPO BASED RECEIVER ENERGY  AND SIC COMPLEXITY AWARE NOMA SCHEDULING",
+      "tech_stack": [
+        "Python"
+      ],
+      "bullets": [
+        "Developed MULTI OBJECTIVE PPO BASED RECEIVER ENERGY  AND SIC COMPLEXITY AWARE NOMA SCHEDULING using Python.",
+        "Implemented core system architecture utilizing Python.",
+        "Validated functionality through structured testing and end-to-end verification."
+      ]
+    },
+    {
+      "id": "sdn-ddos-mitigation",
+      "title": "SDN Multi-Type DDoS Detection & Reversible Mitigation",
+      "tech_stack": [
+        "Python",
+        "Mininet",
+        "Ryu SDN",
+        "scikit-learn",
+        "SVM",
+        "Random Forest"
+      ],
+      "bullets": [
+        "Two-stage multi-type DDoS detection and graduated reversible mitigation framework implemented in a Mininet + Ryu SDN smart campus network, extending a Hybrid SVM-RF machine learning classification architecture.",
+        "Implemented core system architecture utilizing Python, Mininet, Ryu SDN, scikit-learn.",
+        "Validated functionality through structured testing and end-to-end verification."
+      ]
+    }
+  ],
+  "certifications": [
+    "Cisco Networking Academy: CCNA Introduction to Networks",
+    "Cisco Networking Academy: CCNA Switching, Routing, and Wireless Essentials",
+    "Cisco Networking Academy: CCNA Enterprise Networking, Security, and Automation"
+  ]
+}

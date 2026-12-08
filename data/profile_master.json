@@ -1,0 +1,91 @@
+{
+  "name": "Battagiri Ranga Charvik",
+  "location": "Hyderabad, Telangana, India",
+  "contact": {
+    "email": "charvik.battagiri@gmail.com",
+    "phone": "+91 6304516398",
+    "github": "https://github.com/charvikbattagiri057",
+    "github_username": "charvikbattagiri057"
+  },
+  "preferences": {
+    "target_roles": [
+      "Software Engineering Intern",
+      "Full-Stack Developer Intern",
+      "AI/ML Intern",
+      "Embedded Systems Intern",
+      "IoT/Hardware Intern",
+      "VLSI Design Intern"
+    ],
+    "preferred_locations": [
+      "Remote",
+      "Work From Home",
+      "Hyderabad",
+      "Hybrid"
+    ],
+    "min_stipend_inr": 10000,
+    "allow_unpaid": false,
+    "allow_unlisted_on_direct_ats_if_fit_gte": 85
+  },
+  "education": [
+    {
+      "degree": "B.Tech in Electronics and Communication Engineering (ECE)",
+      "institution": "KLH University (KL University, Hyderabad)",
+      "roll_no": "2520040108",
+      "status": "Pursuing",
+      "period": "2025–2029"
+    },
+    {
+      "degree": "Intermediate (MPC)",
+      "institution": "Sri Chaitanya Junior Kalasala",
+      "status": "Completed",
+      "period": "2023–2025"
+    },
+    {
+      "degree": "1st–10th Class",
+      "institution": "Bhashyam Public School",
+      "status": "Completed",
+      "period": "2013–2023"
+    }
+  ],
+  "certifications": [
+    "Cisco Networking Academy: CCNA Introduction to Networks",
+    "Cisco Networking Academy: CCNA Switching, Routing, and Wireless Essentials",
+    "Cisco Networking Academy: CCNA Enterprise Networking, Security, and Automation"
+  ],
+  "skills": {
+    "software_aiml": [
+      "Python",
+      "Java",
+      "C++",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "React",
+      "PostgreSQL",
+      "Socket.IO",
+      "PyTorch",
+      "scikit-learn",
+      "NumPy",
+      "SciPy",
+      "Streamlit",
+      "Gemini API",
+      "Git/GitHub",
+      "Postman",
+      "Linux/WSL"
+    ],
+    "hardware_embedded_vlsi": [
+      "ESP32",
+      "ESP32-CAM",
+      "ESP32-C3",
+      "Arduino",
+      "EasyEDA Pro (PCB Design)",
+      "NI Multisim",
+      "LTspice",
+      "CMOS VLSI Design",
+      "Signal Processing",
+      "SDN (Mininet + Ryu)"
+    ]
+  }
+}

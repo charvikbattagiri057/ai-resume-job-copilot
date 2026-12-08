@@ -1,0 +1,28 @@
+# Secrets & Environment
+.env
+.env.local
+
+# Python Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Persistent Browser Session & Auth
+browser_profile/
+
+# Local SQLite Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated Output PDFs
+output/*.pdf
+output/**/*.pdf
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

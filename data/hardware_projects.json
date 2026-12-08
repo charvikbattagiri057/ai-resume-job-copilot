@@ -1,0 +1,51 @@
+[
+  {
+    "id": "powersentry-iot",
+    "title": "PowerSentry: Smart Power Monitoring & Overload Protection System",
+    "domain": "IoT & Embedded",
+    "description": "ESP32-based smart power monitoring and automated overload protection system utilizing ACS712 current sensor, ZMPT101B voltage sensor, 4-channel relay module, I2C OLED/LCD display, and Blynk IoT integration for real-time telemetry and remote load tripping.",
+    "tech_stack": ["ESP32", "ACS712", "ZMPT101B", "4-Channel Relay", "I2C OLED/LCD", "Blynk IoT", "C++"]
+  },
+  {
+    "id": "sdn-ddos-mitigation",
+    "title": "SDN Multi-Type DDoS Detection & Reversible Mitigation",
+    "domain": "Networking / ML",
+    "description": "Two-stage multi-type DDoS detection and graduated reversible mitigation framework implemented in a Mininet + Ryu SDN smart campus network, extending a Hybrid SVM-RF machine learning classification architecture.",
+    "tech_stack": ["Python", "Mininet", "Ryu SDN", "scikit-learn", "SVM", "Random Forest", "OpenFlow"]
+  },
+  {
+    "id": "gridguard-web",
+    "title": "GridGuard: Real-Time Web Monitoring Platform",
+    "domain": "Full-Stack Web",
+    "description": "Real-time full-stack web application engineered with Node.js, Express, Socket.IO for low-latency bidirectional telemetry streaming, and PostgreSQL for persistent event and state storage.",
+    "tech_stack": ["Node.js", "Express", "Socket.IO", "PostgreSQL", "JavaScript", "HTML", "CSS"]
+  },
+  {
+    "id": "adaptive-am-receiver",
+    "title": "AI-Based Adaptive AM Receiver with Intelligent Noise Cancellation",
+    "domain": "Signal Processing / AI",
+    "description": "Python-based adaptive software-defined AM receiver built with NumPy, SciPy, scikit-learn, PyTorch, and Streamlit that classifies channel noise profiles and dynamically routes signals to LMS, RLS, or neural network denoisers.",
+    "tech_stack": ["Python", "PyTorch", "scikit-learn", "NumPy", "SciPy", "Streamlit", "LMS/RLS Filters"]
+  },
+  {
+    "id": "cmos-8x8-multiplier",
+    "title": "Design Space Exploration of Full Adders in High-Performance 8x8 Multiplier",
+    "domain": "CMOS VLSI",
+    "description": "Gate-level CMOS schematic design, transient simulation, and power-delay-area trade-off analysis of full adder topologies and 64-partial-product 8x8 multipliers in LTspice.",
+    "tech_stack": ["LTspice", "CMOS VLSI Design", "Digital Logic", "Full Adders", "8x8 Multiplier"]
+  },
+  {
+    "id": "ai-power-circuit-gen",
+    "title": "AI-Powered Power Circuit Generator",
+    "domain": "AI / Hardware Automation",
+    "description": "Automated circuit synthesis and verification pipeline combining Python, Gemini API, SKiDL, and LTspice to generate netlists and validate electrical power circuits from natural language prompts.",
+    "tech_stack": ["Python", "Gemini API", "SKiDL", "LTspice"]
+  },
+  {
+    "id": "iot-medicine-reminder-am-rx",
+    "title": "IoT Smart Medicine Reminder Box & Tunable AM Receiver",
+    "domain": "Embedded / Analog Electronics",
+    "description": "ESP32 + RTC + SSD1306 OLED smart medicine reminder prototype with scheduled alerts, alongside an analog tunable AM receiver circuit simulated in NI Multisim and validated on a physical breadboard.",
+    "tech_stack": ["ESP32", "RTC", "SSD1306 OLED", "NI Multisim", "Analog Circuits", "C++"]
+  }
+]
