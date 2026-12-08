@@ -14,12 +14,12 @@ from pydantic import BaseModel, Field
 
 from src.config import (
     BASE_DIR,
-    GEMINI_MODEL,
     PROFILE_MASTER_PATH,
     PROJECTS_MASTER_PATH,
     TAILORED_RESUME_PATH,
     TAILORED_RESUMES_DIR,
     TYPST_TEMPLATE_PATH,
+    generate_with_fallback,
     get_gemini_client,
     load_json,
     save_json,
@@ -169,8 +169,8 @@ def tailor_resume(
             f"JOB DESCRIPTION:\n{jd_text}"
         )
 
-        response = client.models.generate_content(
-            model=GEMINI_MODEL,
+        response = generate_with_fallback(
+            client,
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from playwright.sync_api import Page
 
-from src.config import GEMINI_MODEL, get_gemini_client
+from src.config import generate_with_fallback, get_gemini_client
 
 
 def generate_screening_answer(
@@ -23,7 +23,7 @@ def generate_screening_answer(
         f"CANDIDATE PROFILE: {profile}\n\n"
         f"TAILORED RESUME PROJECTS: {tailored_resume.get('projects', [])}"
     )
-    resp = client.models.generate_content(model=GEMINI_MODEL, contents=prompt)
+    resp = generate_with_fallback(client, contents=prompt)
     return (resp.text or "").strip()
 
 

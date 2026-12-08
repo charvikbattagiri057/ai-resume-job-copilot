@@ -12,10 +12,10 @@ from google.genai import types
 from pydantic import BaseModel, Field
 
 from src.config import (
-    GEMINI_MODEL,
     PROFILE_MASTER_PATH,
     PROJECTS_MASTER_PATH,
     SEARCH_SOURCES_PATH,
+    generate_with_fallback,
     get_gemini_client,
     load_json,
 )
@@ -232,8 +232,8 @@ def normalize_listing_with_gemini(
         f"LISTING:\n{raw_listing}"
     )
 
-    resp = client.models.generate_content(
-        model=GEMINI_MODEL,
+    resp = generate_with_fallback(
+        client,
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
@@ -277,6 +277,36 @@ def passes_hard_filter(
     return True, "ok"
 
 
+def _is_relevant_tech_role(raw_listing: dict, roles: list[str]) -> bool:
+    """Fast pre-filter before Gemini to skip obvious non-tech/sales/marketing listings."""
+    text = f"{raw_listing.get('role', '')} {raw_listing.get('description', '')[:500]}".lower()
+    exclude_terms = (
+        "business development",
+        "sales",
+        "telecalling",
+        "human resources",
+        "hr intern",
+        "social media",
+        "content writing",
+        "graphic design",
+        "motion graphics",
+        "video editing",
+        "digital marketing",
+        "real estate",
+    )
+    if any(term in raw_listing.get("role", "").lower() for term in exclude_terms):
+        return False
+
+    tech_keywords = (
+        "software", "developer", "engineering", "engineer", "python", "java",
+        "full stack", "full-stack", "backend", "frontend", "react", "node",
+        "ai", "ml", "machine learning", "data", "embedded", "iot", "firmware",
+        "vlsi", "rtl", "hardware", "pcb", "electronics", "network", "cloud",
+        "sde", "swe",
+    ) + tuple(r.lower() for r in roles)
+    return any(k in text for k in tech_keywords)
+
+
 def scan_jobs(
     roles: list[str],
     min_stipend: int = 10000,
@@ -295,7 +325,7 @@ def scan_jobs(
     raw_listings.extend(scrape_unstop(roles))
     raw_listings.extend(scrape_direct_ats(roles))
 
-    # Deduplicate by URL and skip already-tracked listings
+    # Deduplicate by URL, skip already-tracked listings, and pre-filter non-tech roles
     seen_urls: set[str] = set()
     fresh_listings: list[dict] = []
     for item in raw_listings:
@@ -303,7 +333,8 @@ def scan_jobs(
         if not u or u in seen_urls or url_exists(u):
             continue
         seen_urls.add(u)
-        fresh_listings.append(item)
+        if _is_relevant_tech_role(item, roles):
+            fresh_listings.append(item)
 
     print(f"[scan] Found {len(fresh_listings)} new unseen listings (evaluating up to {max_evaluate})...")
     queued: list[dict] = []

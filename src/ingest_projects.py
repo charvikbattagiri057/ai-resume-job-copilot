@@ -15,6 +15,7 @@ from src.config import (
     HARDWARE_PROJECTS_PATH,
     PROFILE_MASTER_PATH,
     PROJECTS_MASTER_PATH,
+    generate_with_fallback,
     get_gemini_client,
     load_json,
     save_json,
@@ -121,8 +122,8 @@ def normalize_projects_with_gemini(raw_projects: list[dict]) -> list[dict]:
         f"RAW PROJECTS:\n{raw_projects}"
     )
 
-    response = client.models.generate_content(
-        model=GEMINI_MODEL,
+    response = generate_with_fallback(
+        client,
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",

@@ -25,7 +25,14 @@ SEARCH_SOURCES_PATH = DATA_DIR / "search_sources.json"
 TRACKER_DB_PATH = DATA_DIR / "tracker.db"
 TYPST_TEMPLATE_PATH = TEMPLATES_DIR / "resume_template.typ"
 
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+GEMINI_FALLBACK_MODELS = [
+    GEMINI_MODEL,
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
 
 load_dotenv(BASE_DIR / ".env")
 
@@ -38,6 +45,32 @@ def get_gemini_client() -> genai.Client:
             "GEMINI_API_KEY is not set. Add it to your .env file or environment variables."
         )
     return genai.Client(api_key=api_key)
+
+
+def generate_with_fallback(
+    client: genai.Client,
+    contents: str,
+    config: Any = None,
+) -> Any:
+    """Call Gemini generate_content, falling back across Flash models on 404/503."""
+    from google.genai.errors import APIError
+
+    tried: list[str] = []
+    last_exc: Exception | None = None
+    for model_name in dict.fromkeys(GEMINI_FALLBACK_MODELS):
+        tried.append(model_name)
+        try:
+            return client.models.generate_content(
+                model=model_name,
+                contents=contents,
+                config=config,
+            )
+        except APIError as exc:
+            if getattr(exc, "code", None) in (404, 429, 503):
+                last_exc = exc
+                continue
+            raise
+    raise RuntimeError(f"All Gemini models failed ({tried}): {last_exc}")
 
 
 def load_json(path: Path, default: Any = None) -> Any:
