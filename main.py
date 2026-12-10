@@ -8,6 +8,7 @@ import sys
 from src.apply_copilot import apply_from_queue, apply_to_job
 from src.ingest_projects import sync_projects
 from src.job_watcher import scan_jobs
+from src.local_server import run_bridge_server
 from src.tailor_resume import tailor_resume
 from src.tracker import list_applications
 
@@ -164,6 +165,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_status = sub.add_parser("status", help="Show tracked applications from SQLite")
     p_status.add_argument("--filter", default=None, help="Filter by status (DISCOVERED, TAILORED, APPLIED, SKIPPED)")
     p_status.set_defaults(func=cmd_status)
+
+    p_serve = sub.add_parser("serve", help="Start local HTTP bridge (127.0.0.1:8765) for Chrome extension")
+    p_serve.add_argument("--port", type=int, default=8765, help="Port for local bridge server")
+    p_serve.set_defaults(func=lambda a: run_bridge_server(port=a.port))
 
     return parser
 

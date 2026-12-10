@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Resume & Job Copilot</title>
+  <style>
+    body {
+      width: 360px;
+      margin: 0;
+      padding: 14px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    h2 {
+      margin: 0 0 8px 0;
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #1e293b;
+      color: #94a3b8;
+    }
+    .badge.ok { background: #064e3b; color: #34d399; }
+    .badge.err { background: #7f1d1d; color: #fca5a5; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 10px;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+    .row { display: flex; gap: 8px; margin-bottom: 8px; }
+    button {
+      flex: 1;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary { background: #3b82f6; color: #fff; }
+    .btn-primary:hover { background: #2563eb; }
+    .btn-accent { background: #10b981; color: #052e16; }
+    .btn-accent:hover { background: #059669; color: #fff; }
+    .btn-muted { background: #334155; color: #e2e8f0; }
+    .btn-muted:hover { background: #475569; }
+    .mono {
+      font-family: Consolas, monospace;
+      font-size: 11px;
+      word-break: break-all;
+      color: #cbd5e1;
+    }
+    #statusMsg {
+      font-size: 11px;
+      color: #93c5fd;
+      min-height: 16px;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h2>
+    <span>AI Resume Copilot</span>
+    <span id="bridgeBadge" class="badge">Checking...</span>
+  </h2>
+
+  <div class="card">
+    <div id="pageTitle" style="font-weight: 600; margin-bottom: 4px;">Active Tab</div>
+    <div id="pageUrl" class="mono"></div>
+  </div>
+
+  <div class="row">
+    <button id="tailorBtn" class="btn-primary">1. Tailor PDF</button>
+    <button id="autofillBtn" class="btn-accent" disabled>2. Autofill (HITL)</button>
+  </div>
+
+  <div id="resultCard" class="card" style="display: none;">
+    <div><strong>Company:</strong> <span id="resCompany"></span> | <strong>Fit:</strong> <span id="resFit"></span>%</div>
+    <div style="margin-top: 4px;"><strong>Role:</strong> <span id="resRole"></span></div>
+    <div style="margin-top: 4px;"><strong>PDF:</strong> <span id="resPdf" class="mono"></span></div>
+  </div>
+
+  <div class="row">
+    <button id="appliedBtn" class="btn-muted" disabled>Mark Applied</button>
+    <button id="skipBtn" class="btn-muted" disabled>Skip</button>
+  </div>
+
+  <div id="statusMsg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

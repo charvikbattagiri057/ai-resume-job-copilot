@@ -100,3 +100,11 @@ python main.py apply --from-queue
 ```powershell
 python main.py status
 ```
+
+### 6. Chrome Extension (Use in Your Regular Chrome Browser)
+1. Start the local bridge server:
+   ```powershell
+   python main.py serve
+   ```
+2. Open `chrome://extensions` in Chrome, enable **Developer mode** (top-right), click **Load unpacked**, and select the `chrome_extension/` folder.
+3. Open any job posting on Internshala, LinkedIn, Unstop, Greenhouse, Lever, or Ashby, click the **AI Resume & Job Copilot** extension icon, then click **1. Tailor PDF** -> **2. Autofill (HITL)** -> attach your tailored PDF -> click Submit -> click **Mark Applied**.
