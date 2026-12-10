@@ -160,7 +160,7 @@ def get_queued_applications(limit: int = 10) -> list[dict]:
             """
             SELECT * FROM applications
             WHERE status IN ('DISCOVERED', 'TAILORED')
-            ORDER BY (fit_score * 0.7 + MIN(stipend_min_inr / 1000.0, 100.0) * 0.3) DESC
+            ORDER BY (fit_score * 0.7 + (stipend_min_inr / 1000.0) * 0.3) DESC
             LIMIT ?
             """,
             (limit,),

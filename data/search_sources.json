@@ -14,6 +14,22 @@
     },
     "min_stipend_param": "stipend"
   },
+  "unstop": {
+    "enabled": true,
+    "api_url": "https://unstop.com/api/public/opportunity/search-result?opportunity=internships&per_page=20&searchTerm={query}"
+  },
+  "linkedin_guest": {
+    "enabled": true,
+    "api_url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords={query}&location={location}&f_E=1&start=0"
+  },
+  "remotive": {
+    "enabled": true,
+    "api_url": "https://remotive.com/api/remote-jobs?search={query}&limit=15"
+  },
+  "arbeitnow": {
+    "enabled": true,
+    "api_url": "https://www.arbeitnow.com/api/job-board-api"
+  },
   "wellfound": {
     "enabled": true,
     "search_urls": [
@@ -21,20 +37,28 @@
       "https://wellfound.com/role/r/machine-learning-engineer?remote=true&jobType=internship"
     ]
   },
-  "unstop": {
-    "enabled": true,
-    "api_url": "https://unstop.com/api/public/opportunity/search-result?opportunity=internships&per_page=20&searchTerm={query}"
-  },
   "direct_ats": {
     "greenhouse": [
       "razorpay",
       "postman",
-      "browserstack"
+      "browserstack",
+      "groww",
+      "phonepe",
+      "swiggy",
+      "stripe",
+      "anthropic"
     ],
     "lever": [
       "CRED",
-      "meesho"
+      "meesho",
+      "fampay",
+      "smallcase"
     ],
-    "ashby": []
+    "ashby": [
+      "linear",
+      "openai",
+      "perplexity",
+      "vercel"
+    ]
   }
 }

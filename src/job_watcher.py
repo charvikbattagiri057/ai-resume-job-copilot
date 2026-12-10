@@ -212,6 +212,146 @@ def scrape_direct_ats(roles: list[str], limit_per_board: int = 10) -> list[dict]
         except Exception as exc:
             print(f"[scan] Lever ({board}) warning: {exc}")
 
+    for board in ats.get("ashby", []):
+        try:
+            resp = requests.get(
+                f"https://api.ashbyhq.com/posting-api/job-board/{board}",
+                timeout=15,
+            )
+            if resp.status_code != 200:
+                continue
+            for job in resp.json().get("jobs", []):
+                title = job.get("title", "")
+                if "intern" not in title.lower():
+                    continue
+                listings.append(
+                    {
+                        "platform": "ashby",
+                        "company": board.capitalize(),
+                        "role": title,
+                        "location": job.get("location", "") or ("Remote" if job.get("isRemote") else ""),
+                        "stipend_raw": "Unlisted",
+                        "description": re.sub(r"<[^>]+>", " ", job.get("descriptionHtml", ""))[:2500],
+                        "url": job.get("jobUrl", ""),
+                    }
+                )
+        except Exception as exc:
+            print(f"[scan] Ashby ({board}) warning: {exc}")
+
+    return listings
+
+
+def scrape_linkedin_guest(roles: list[str], modes: list[str], limit: int = 10) -> list[dict]:
+    """Fetch internship postings via LinkedIn public guest job search endpoint."""
+    sources = load_json(SEARCH_SOURCES_PATH, {})
+    cfg = sources.get("linkedin_guest", {})
+    if not cfg.get("enabled", True):
+        return []
+    api_tpl = cfg.get("api_url", "")
+    if not api_tpl:
+        return []
+
+    location = "Hyderabad, Telangana, India" if "hyderabad" in modes else "India"
+    listings: list[dict] = []
+    for role in roles:
+        try:
+            url = api_tpl.format(query=quote_plus(f"{role} Intern"), location=quote_plus(location))
+            resp = requests.get(url, headers=_headers(), timeout=15)
+            if resp.status_code != 200:
+                continue
+            soup = BeautifulSoup(resp.text, "html.parser")
+            for card in soup.select("li")[:limit]:
+                title_el = card.select_one("h3.base-search-card__title")
+                comp_el = card.select_one("h4.base-search-card__subtitle")
+                loc_el = card.select_one("span.job-search-card__location")
+                link_el = card.select_one("a.base-card__full-link")
+                href = link_el.get("href", "").split("?")[0] if link_el else ""
+                if not href or not title_el:
+                    continue
+                listings.append(
+                    {
+                        "platform": "linkedin",
+                        "company": comp_el.get_text(strip=True) if comp_el else "Unknown",
+                        "role": title_el.get_text(strip=True),
+                        "location": loc_el.get_text(strip=True) if loc_el else location,
+                        "stipend_raw": "Unlisted",
+                        "description": card.get_text(" ", strip=True)[:2000],
+                        "url": href,
+                    }
+                )
+        except Exception as exc:
+            print(f"[scan] LinkedIn guest warning ({role}): {exc}")
+    return listings
+
+
+def scrape_remotive(roles: list[str], limit: int = 10) -> list[dict]:
+    """Fetch remote tech roles/internships from Remotive public JSON API."""
+    sources = load_json(SEARCH_SOURCES_PATH, {})
+    cfg = sources.get("remotive", {})
+    if not cfg.get("enabled", True):
+        return []
+    api_tpl = cfg.get("api_url", "")
+    if not api_tpl:
+        return []
+
+    listings: list[dict] = []
+    for role in roles:
+        try:
+            url = api_tpl.format(query=quote_plus(f"{role} intern"))
+            resp = requests.get(url, headers=_headers(), timeout=15)
+            if resp.status_code != 200:
+                continue
+            for job in resp.json().get("jobs", [])[:limit]:
+                listings.append(
+                    {
+                        "platform": "remotive",
+                        "company": job.get("company_name", "Unknown"),
+                        "role": job.get("title", "Intern"),
+                        "location": job.get("candidate_required_location", "Remote"),
+                        "stipend_raw": job.get("salary", "") or "Unlisted",
+                        "description": re.sub(r"<[^>]+>", " ", job.get("description", ""))[:2500],
+                        "url": job.get("url", ""),
+                    }
+                )
+        except Exception as exc:
+            print(f"[scan] Remotive warning ({role}): {exc}")
+    return listings
+
+
+def scrape_arbeitnow(roles: list[str], limit: int = 15) -> list[dict]:
+    """Fetch tech internships from Arbeitnow public job board JSON API."""
+    sources = load_json(SEARCH_SOURCES_PATH, {})
+    cfg = sources.get("arbeitnow", {})
+    if not cfg.get("enabled", True):
+        return []
+    api_url = cfg.get("api_url", "")
+    if not api_url:
+        return []
+
+    listings: list[dict] = []
+    try:
+        resp = requests.get(api_url, headers=_headers(), timeout=15)
+        if resp.status_code != 200:
+            return []
+        for job in resp.json().get("data", []):
+            title = job.get("title", "")
+            if "intern" not in title.lower():
+                continue
+            listings.append(
+                {
+                    "platform": "arbeitnow",
+                    "company": job.get("company_name", "Unknown"),
+                    "role": title,
+                    "location": "Remote" if job.get("remote") else job.get("location", ""),
+                    "stipend_raw": "Unlisted",
+                    "description": re.sub(r"<[^>]+>", " ", job.get("description", ""))[:2500],
+                    "url": job.get("url", ""),
+                }
+            )
+            if len(listings) >= limit:
+                break
+    except Exception as exc:
+        print(f"[scan] Arbeitnow warning: {exc}")
     return listings
 
 
@@ -324,6 +464,9 @@ def scan_jobs(
         raw_listings.extend(scrape_internshala(url))
     raw_listings.extend(scrape_unstop(roles))
     raw_listings.extend(scrape_direct_ats(roles))
+    raw_listings.extend(scrape_linkedin_guest(roles, allowed_modes))
+    raw_listings.extend(scrape_remotive(roles))
+    raw_listings.extend(scrape_arbeitnow(roles))
 
     # Deduplicate by URL, skip already-tracked listings, and pre-filter non-tech roles
     seen_urls: set[str] = set()
@@ -367,7 +510,7 @@ def scan_jobs(
                 url=raw["url"],
                 status="DISCOVERED",
             )
-            composite = round(norm.fit_score * 0.7 + min(norm.stipend_min_inr / 1000.0, 100.0) * 0.3, 1)
+            composite = round(norm.fit_score * 0.7 + (norm.stipend_min_inr / 1000.0) * 0.3, 1)
             queued.append(
                 {
                     "id": row_id,
